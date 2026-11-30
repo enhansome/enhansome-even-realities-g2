@@ -37,7 +37,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [EH-InNovel](https://github.com/even-realities/EH-InNovel) ⭐ 15 | 🐛 1 | 🌐 Kotlin | 📅 2026-03-25 - Official Even Hub web demo: a simple novel reader for the G2.
 * [Even Enterprise SDK (Flutter)](https://github.com/even-realities/flutter_enterprise_sdk) ⭐ 9 | 🐛 0 | 🌐 Dart | 📅 2026-11-11 - Flutter plugin to connect enterprise-designated G2 glasses on Android and iOS.
 * [lvgl-sys-v9](https://github.com/even-realities/lvgl-sys-v9) ⭐ 4 | 🐛 0 | 🌐 Rust | 📅 2026-08-31 - Official LVGL v9 system library for the G2 display stack.
-* [Even Enterprise SDK](https://github.com/even-realities/enterprise_sdk) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-11 - Provides native Android and iOS SDKs for enterprise-authorized G2 glasses.
+* [Even Enterprise SDK](https://github.com/even-realities/enterprise_sdk) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-30 - Provides native Android and iOS SDKs for enterprise-authorized G2 glasses.
 * [Even Realities Feedback](https://github.com/even-realities/feedback) ⭐ 0 | 🐛 0 | 📅 2026-11-11 - Collects feature requests for the G2, R1, Even Hub and the SDK.
 * [Even Hub Developer Portal](https://hub.evenrealities.com) - Official portal to build, test, and publish apps directly to the G2.
 * [Even Realities Developer Docs](https://hub.evenrealities.com/docs) - Official SDK documentation for plugins, widgets, and AI integrations.
@@ -62,13 +62,13 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 
 ## SDK, Tooling, and Simulators
 
-* [MentraOS](https://github.com/Mentra-Community/MentraOS) ⭐ 2,468 | 🐛 115 | 🌐 TypeScript | 📅 2026-11-28 - Open-source smart-glasses OS and app SDK that drives the G2, among other glasses, over BLE.
-* [faceclaw](https://github.com/jimrandomh/faceclaw) ⭐ 133 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-29 - Native desktop dashboard for driving the G2 display outside the WebView.
+* [MentraOS](https://github.com/Mentra-Community/MentraOS) ⭐ 2,468 | 🐛 116 | 🌐 TypeScript | 📅 2026-11-30 - Open-source smart-glasses OS and app SDK that drives the G2, among other glasses, over BLE.
+* [faceclaw](https://github.com/jimrandomh/faceclaw) ⭐ 134 | 🐛 21 | 🌐 TypeScript | 📅 2026-11-30 - Native desktop dashboard for driving the G2 display outside the WebView.
 * [even-toolkit](https://github.com/fabioglimb/even-toolkit) ⭐ 102 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-06 - Shared SDK utilities: design system, web components, pixel-art icons, an STT module, and pixel-accurate G2 text measurement.
 * [even-dev](https://github.com/BxNxM/even-dev) ⭐ 88 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-23 - Even Hub simulator and multi-app test environment for building and testing G2 apps locally.
-* [xg-glass-sdk](https://github.com/hkust-spark/xg-glass-sdk) ⭐ 55 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-23 - One API for camera, mic, display, and audio across the G2, Rokid, Meta Ray-Ban, Brilliant Labs Frame, RayNeo, and INMO, with a simulator.
+* [xg-glass-sdk](https://github.com/hkust-spark/xg-glass-sdk) ⭐ 55 | 🐛 22 | 🌐 Kotlin | 📅 2026-11-30 - One API for camera, mic, display, and audio across the G2, Rokid, Meta Ray-Ban, Brilliant Labs Frame, RayNeo, and INMO, with a simulator.
 * [Glyph](https://github.com/gabrielevierti/glyph) ⭐ 26 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-18 - Graphics and UI framework for G2 apps that renders a full framebuffer and sends only the changed tiles.
-* [Mentra-Bluetooth-SDK-Starter-Kit](https://github.com/Mentra-Community/Mentra-Bluetooth-SDK-Starter-Kit) ⭐ 20 | 🐛 6 | 📅 2026-11-28 - Apache-2.0 native BLE SDK starter kit for connecting an Android, iOS, or React Native app to smart glasses, including the G2, powered by MentraOS.
+* [Mentra-Bluetooth-SDK-Starter-Kit](https://github.com/Mentra-Community/Mentra-Bluetooth-SDK-Starter-Kit) ⭐ 20 | 🐛 6 | 📅 2026-11-30 - Apache-2.0 native BLE SDK starter kit for connecting an Android, iOS, or React Native app to smart glasses, including the G2, powered by MentraOS.
 * [OpenEvenSdk](https://github.com/Thepizzapie/OpenEvenSdk) ⭐ 12 | 🐛 0 | 🌐 Swift | 📅 2026-06-15 - Local-first G2 toolkit with Python, Swift, and Kotlin BLE bridges and protocol documentation.
 * [g2-kit](https://github.com/RAZKOM/g2-kit) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-02 - Provides drawn UI components for G2 apps: charts, controls and HUD pieces as image tiles.
 * [even-realities-g2-glasses](https://github.com/brianmatzelle/even-realities-g2-glasses) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-03 - Starter template for building G2 plugins with TypeScript and Vite.
@@ -78,7 +78,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [ER Studio](https://github.com/gabrielevierti/er-studio) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-18 - VS Code extension that runs the G2 simulator, dev server, and SDK reference next to your code.
 * [ehup](https://github.com/takashicompany/even-hub-uploader) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-08-25 - Command-line tool that drives the Even Hub developer portal to upload builds, manage beta testers, and change release state.
 * [EvenHub Grok Bot](https://github.com/zichenzhang04/even-grokbot-avatars) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-08-12 - Animation demo running three synchronized line-art avatars on the G2, showing the bitmap-transfer and luminance-0 transparency pattern.
-* [mentra-bluetooth-sdk-ios](https://github.com/Mentra-Community/mentra-bluetooth-sdk-ios) ⭐ 3 | 🐛 1 | 🌐 Swift | 📅 2026-11-28 - Swift Package Manager distribution of the Mentra Bluetooth SDK for iOS.
+* [mentra-bluetooth-sdk-ios](https://github.com/Mentra-Community/mentra-bluetooth-sdk-ios) ⭐ 3 | 🐛 1 | 🌐 Swift | 📅 2026-11-30 - Swift Package Manager distribution of the Mentra Bluetooth SDK for iOS.
 * [even-realities-app-template](https://github.com/r4stl1n/even-realities-app-template) ⭐ 3 | 🐛 0 | 🌐 Swift | 📅 2026-07-24 - MIT-licensed native SwiftUI baseline app for the G2 and R1 ring, with direct BLE, LC3 audio, microphone capture, and on-device speech-to-text.
 * [matic even](https://github.com/maticsh/matic-even) ⭐ 3 | 🐛 8 | 🌐 TypeScript | 📅 2026-10-22 - Collects measured G2 hardware findings and TypeScript packages for glasses, phone and tests.
 * [g2-icon-studio](https://github.com/naotake/g2-icon-studio) ⭐ 2 | 🐛 0 | 🌐 HTML | 📅 2026-06-08 - Browser tool for creating the 24x24 monochrome app icons Even Hub requires, with a 1-bit image converter and pixel editor.
@@ -113,7 +113,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [EvenG2 Game Engine Debug Bridge](https://github.com/TakaakiIchijo/EvenG2_GameEngineDebugBridge) ⭐ 0 | 🐛 0 | 🌐 GDScript | 📅 2026-08-26 - Sends Unity and Godot debug logs over the local network to the G2 for on-device viewing while you develop.
 * [EvenReal Cam](https://github.com/Hyunki6040/evenreal-cam) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-08 - Overlays the G2 HUD on a phone camera feed to shoot demo photos and videos.
 * [g2-engine](https://github.com/Jadoking/g2-engine) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-09 - Draws 16-level graphics in a software framebuffer and sends only changed tiles to the glasses.
-* [GlassPort](https://github.com/MrDorachan/GlassPort) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29 - Android app that gives Even Hub plugins phone data over localhost, with an add-on system.
+* [GlassPort](https://github.com/MrDorachan/GlassPort) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-30 - Android app that gives Even Hub plugins phone data over localhost, with an add-on system.
 * [even\_native\_bridge](https://github.com/aegray/even_native_bridge) ⭐ 0 | 🐛 0 | 🌐 Dart | 📅 2026-02-02 - Runs an Android web server that gives Even Hub apps access to native phone features.
 * [g2-relay](https://github.com/carlmasters02/g2-relay) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-08-12 - Cloudflare Worker that relays WebSocket audio to the OpenAI realtime translation API and hides the key.
 * [Isometric SF G2 Fitting Lab](https://github.com/d3hospitality/isometric-sf-even-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-07 - Shows an isometric San Francisco map and tunes display contrast and dithering on the G2.
@@ -164,7 +164,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Even G1 Firmware](https://github.com/JohnRThomas/Even-G1-Firmware) ⭐ 7 | 🐛 0 | 🌐 C | 📅 2026-11-23 - Open-source replacement firmware for the G1 glasses that stays compatible with the official app.
 * [G2 bootloader patch](https://github.com/drdaeman/g2-bootloader-patch) ⭐ 6 | 🐛 1 | 🌐 Python | 📅 2026-11-15 - Patches the G2 bootloader to run RAM programs over UART through the case pogo pins.
 * [g2emu](https://github.com/ithinkthisiscool/g2emu) ⭐ 5 | 🐛 0 | 🌐 Python | 📅 2026-10-23 - Runs genuine G2 firmware in Renode and shows the display in a GTK app.
-* [damage-wm](https://github.com/expectbugs/damage-wm) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-28 - From-scratch window manager and compositor for the G2 on custom firmware, batching per-frame screen damage into a single BLE message, with a measured latency curve replacing the modeled numbers.
+* [damage-wm](https://github.com/expectbugs/damage-wm) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-30 - From-scratch window manager and compositor for the G2 on custom firmware, batching per-frame screen damage into a single BLE message, with a measured latency curve replacing the modeled numbers.
 * [g2-thai](https://github.com/rayriffy/even-g2-thai) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-18 - Patches G2 firmware with a Thai bitmap font so the glasses render Thai text, with documented checksum verification and a rebase playbook.
 * [b-d](https://github.com/b-d-io/b-d) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-14 - Provides firmware-exact G2 text layout tools, a lens simulator and an MCP server.
 * [even-g2-rs](https://github.com/kenh0u/even-g2-rs) ⭐ 0 | 🐛 0 | 🌐 Rust | 📅 2026-11-22 - Rust protocol stack, SDK, CLI, and HUD emulator for the G2 over BLE.
@@ -182,6 +182,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Even-G2-Sentinel-Ops](https://github.com/btstevens1984az/Even-G2-Sentinel-Ops) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-09 - Fully offline IT security toolkit for the G2 and R1 ring with eight operator tools.
 * [even-g2-calendar-companion](https://github.com/harikapadia999/even-g2-calendar-companion) ⭐ 3 | 🐛 2 | 🌐 TypeScript | 📅 2026-02-22 - Next-event calendar notifications on the G2 over an optimized BLE path.
 * [SalesEye](https://github.com/cphizz/SalesEye) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-03-03 - Real-time sales coach that detects objections and buying signals on live calls and surfaces cues on the lens.
+* [StageCue](https://github.com/Xuefeng-Zhu/StageCue) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-18 - Imports PPTX files and shows speaker notes on the G2, controlled with the R1 ring.
 * [wordpeek-g2](https://github.com/Alireza29675/wordpeek-g2) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-20 - Reading companion that shows the meaning or translation of a spoken or typed word.
 * [even-g2-obsidian](https://github.com/hiraghi/even-g2-obsidian) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-04 - Browse and edit an Obsidian vault on the G2 with live editor mirroring and IME composition support.
 * [notion-ultimate-brain-even-g2](https://github.com/hofstede-matheus/notion-ultimate-brain-even-g2) ⭐ 2 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-24 - Ultimate Brain Notion template surfaced as a G2 interface.
@@ -192,11 +193,12 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [even-g2-aviation-weather](https://github.com/MrMartellato/even-g2-aviation-weather) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-28 - Live METAR and TAF aviation weather on the G2.
 * [bible-memory-g2](https://github.com/gn2b5gvcq5-tech/bible-memory-g2) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-21 - Scripture memory app with AI verse suggestions and fill-in-the-blank practice.
 * [G2 Network Scanner](https://github.com/btstevens1984az/Even-G2-Network-Scanner) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-09 - Shows local network status on the G2 and alerts you when a new device joins the LAN.
+* [Applied Resonance](https://github.com/cwklurks/applied-resonance) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-10-04 - Learns how a healthy machine sounds through the G2 microphone and warns you when the sound changes.
 * [Mudra Bridge](https://github.com/Martensiter/even-mudra-bridge) ⭐ 2 | 🐛 6 | 🌐 Python | 📅 2026-09-06 - Forwards Mudra Link wristband gestures to the G2 as navigation input.
 * [Flipctl](https://github.com/P1R4N351/flipctl) ⭐ 2 | 🐛 0 | 🌐 Java | 📅 2026-10-10 - Mirrors a Flipper Zero on the G2 and launches saved signals with the R1 ring.
-* [StageCue](https://github.com/Xuefeng-Zhu/StageCue) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-18 - Imports PPTX files and shows speaker notes on the G2, controlled with the R1 ring.
 * [nutshell-browser](https://github.com/double-r-squared/nutshell-browser) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-04 - Browser extension that sends the current tab to the G2 for hands-free reading.
 * [Nutshell for VS Code](https://github.com/double-r-squared/nutshell-vscode) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-03 - Serves your project docs to the G2 from a VS Code extension.
+* [even-playground](https://github.com/eretica/even-playground) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-16 - Shows a conversation partner's mood as a scouter-style gauge display on the G2.
 * [The Void](https://github.com/plungarini/the-void-even) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Shows a live global death counter from World Bank data, reset by tap.
 * [Quietglass](https://github.com/samuelvoltarius/quietglass-g2) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-02 - Collects 24 G2 apps that run on your own hardware without cloud or API keys.
 * [Simple HUD](https://github.com/ryanadiaz/simple-hud) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-12 - Minimalist heads-up display showing clock, weather, and microphone level on the G2.
@@ -208,22 +210,24 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [2FA-for-G2](https://github.com/a-bissell/2FA-for-G2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-21 - TOTP authenticator that runs on your face.
 * [Sun-Scout-Pro](https://github.com/quemorez/Sun-Scout-Pro) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-08 - Cinematography sun-tracking HUD with solar position, golden-hour timing, and a rotating sun-path map.
 * [Status Deck](https://github.com/bigdra50/even-status-deck) ⭐ 1 | 🐛 22 | 🌐 TypeScript | 📅 2026-07-02 - HUD showing time, battery, and optional PC or AI-tool status from a local server.
-* [Applied Resonance](https://github.com/cwklurks/applied-resonance) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-04 - Learns how a healthy machine sounds through the G2 microphone and warns you when the sound changes.
 * [Salah Companion](https://github.com/rmazumder/even-g2-salah-companion) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-23 - Five daily prayer times and the Hijri date on the HUD, computed on device.
 * [Quick Tip](https://github.com/btstevens1984az/Even-G2-Quick-Tip-Calculator) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-09 - Calculates a tip and splits the bill by party size, with the result on the G2.
 * [G2 Auth](https://github.com/ARCANGEL0/even-auth) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-13 - Shows TOTP codes on the glasses and imports accounts from Google, Proton, and other authenticators.
 * [R1 Remote](https://github.com/AllCrumb/R1-Remote) ⭐ 1 | 🐛 0 | 📅 2026-11-03 - Controls a Windows 11 PC with swipe gestures from the Even R1 ring.
+* [Who's Who for Even G2](https://github.com/Bhanu047/whos-who-g2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - Shows one card per person, with role and notes, so you can recall names at events.
 * [EMI Detector](https://github.com/RazBalin/Acoustic_EMI_Detector) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-16 - Uses the four-microphone array to show mains-frequency harmonics on the G2 display.
 * [Scoreboard](https://github.com/Tylerthecreator32/scoreboard) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-22 - High-contrast game scoreboard with timer and period tracking for the G2.
 * [Noor Quran](https://github.com/alhusariuk-cell/noor-quran) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-01 - Shows the Quran in Madani Mushaf layout on the G2 using Arabic text rendered as image tiles.
-* [even-playground](https://github.com/eretica/even-playground) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-16 - Shows a conversation partner's mood as a scouter-style gauge display on the G2.
+* [Cue (alphagengar1)](https://github.com/alphagengar1/cue) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - Shows three short networking cards on the G2 after you say a name, organisation, and role.
 * [Catch](https://github.com/linusho123/catch) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - Holds names and promises from a conversation and shows them on the G2.
 * [Pomodoro G2](https://github.com/marceloleda/pomodoro-even-g2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-12 - Runs a Pomodoro timer on the G2 with a compact corner view.
 * [G2 Launcher](https://github.com/rjmacalino/g2-launcher) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-20 - Launcher app for the G2 built on the Even Hub SDK, with a developer guide in the README.
 * [StepWise](https://github.com/robsartin/stepwise) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-18 - Guides cooking steps by voice with live timers on the glasses.
 * [obsidian-atoms](https://github.com/taihartman/obsidian-atoms) ⭐ 1 | 🐛 64 | 🌐 TypeScript | 📅 2026-10-20 - Captures thoughts into Obsidian and files them as linked notes, with a G2 companion app.
 * [glint-g2](https://github.com/EmCousin/glint-g2) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-10 - Holds the source code of the Glint plugin published on Even Hub.
+* [GhostBuild](https://github.com/tanushsavadi/GhostBuild) ⭐ 1 | 🐛 2 | 🌐 Python | 📅 2026-10-18 - Gives hands-free help for build and repair tasks on the G2.
 * [even-pomodoro](https://github.com/shibomb/even-pomodoro) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-11 - Runs hands-free Pomodoro focus sessions on the G2.
+* [footnote](https://github.com/sohailgidwani/footnote) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-18 - Shows unfamiliar company terms and their owners on the G2.
 * [even\_score](https://github.com/opinsky/even_score) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-20 - Live score tracker for the G2.
 * [ER Markdown Notes](https://github.com/Katazui/ER-Markdown-Notes) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-09 - Markdown notes browsed on the G2 HUD and edited on the phone, stored in IndexedDB.
 * [NBA Pulse](https://github.com/Minna-Cross/even-nba-pulse) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-25 - Live NBA game tracker for the G2 with a play-by-play timeline and multi-game navigation.
@@ -242,7 +246,6 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Footy Live](https://github.com/johannboehme/footy-live) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-06 - Live AFL scores, fixtures, and the ladder on the G2.
 * [Moon Phase](https://github.com/chrissantorelli/moonphase-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-28 - Current moon phase, illumination, and days to the next full or new moon.
 * [LINE MTC](https://github.com/9vibes/LINE-MTC) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-04 - Keeps a shared aircraft running log with G2 phone companions.
-* [Who's Who for Even G2](https://github.com/Bhanu047/whos-who-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - Shows one card per person, with role and notes, so you can recall names at events.
 * [Net Tools](https://github.com/BrokenFish/even-g2-nettools) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-11 - Network cheat sheets and a subnet calculator on the glasses.
 * [Even Hub Pomodoro Timer](https://github.com/BugeshiC/evenhub-pomodoro-timer) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-11 - Runs a Pomodoro focus timer on the glasses with adjustable length and tap controls.
 * [Even Phone Companion](https://github.com/DeeJanuz/even-t3-android) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-09-06 - Android app that forwards selected notifications to the G2 for dictated replies.
@@ -255,7 +258,6 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [VisTwin G2 Plugins](https://github.com/VistwinDev/vistwin-g2-plugins) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-23 - Provides a Pomodoro timer and a voice mind-map app for the G2, built as a monorepo.
 * [SlideCue](https://github.com/agoodbear/slidecue) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - Shows Keynote speaker notes on the glasses and turns the page when slides change.
 * [Noor Prayer](https://github.com/alhusariuk-cell/noor-prayer) ⭐ 0 | 🐛 2 | 🌐 TypeScript | 📅 2026-05-02 - Shows prayer times, a next-prayer countdown, and the Hijri calendar on the glasses.
-* [Cue (alphagengar1)](https://github.com/alphagengar1/cue) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - Shows three short networking cards on the G2 after you say a name, organisation, and role.
 * [Haven](https://github.com/ayaanma/haven) ⭐ 0 | 🐛 3 | 🌐 TypeScript | 📅 2026-10-18 - Texts your emergency contacts with your location after a countdown on the G2.
 * [trellis-evenhub](https://github.com/benkolera/trellis-evenhub) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-31 - Shows your Trellis planner entry, focus timer and habit nudges on the G2.
 * [evenlink](https://github.com/bropple/evenlink) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-08-25 - Streams a Flipper Zero screen to the G2 and maps R1 ring gestures to Flipper buttons.
@@ -267,11 +269,10 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [g2-glance](https://github.com/miinimal/g2-glance) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14 - Shows your next action, deadlines and voice notes on the G2 and MentraOS glasses.
 * [Hitme](https://github.com/mumoryan/hitme) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-20 - Shows motivational quotes on the G2 when you say Hey Even, hit me.
 * [flipper-g2](https://github.com/pricem0595/flipper-g2) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-09-24 - Controls a Flipper Zero from the G2 through an Android bridge app.
-* [EG2Apps](https://github.com/rod-git-hub/EG2Apps) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Two offline Even Hub apps: notes and checklists, and a talk presenter with a stopwatch.
+* [EG2Apps](https://github.com/rod-git-hub/EG2Apps) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Two offline Even Hub apps: notes and checklists, and a talk presenter with a stopwatch.
 * [PolLens](https://github.com/staude/pollens-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-31 - Shows six-type pollen forecasts for four days using Open-Meteo, with no API key.
 * [even-g2-fft](https://github.com/watlablog/even-g2-fft) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - Records glasses microphone audio and shows a live waveform and averaged FFT spectrum on the G2.
 * [Smart Dive](https://github.com/zeke-japan/smart-dive-reinvent) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-07 - Browses AWS re:Invent sessions on the G2 and R1 ring using Amazon Bedrock.
-* [GhostBuild](https://github.com/tanushsavadi/GhostBuild) ⭐ 0 | 🐛 2 | 🌐 Python | 📅 2026-10-18 - Gives hands-free help for build and repair tasks on the G2.
 * [cf-connect-g2](https://github.com/walm/cf-connect-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-19 - Shows the Cloudflare Connect 2026 schedule on the G2.
 * [g2-even-note-taking](https://github.com/NicChoo96/g2-even-note-taking) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-12 - Syncs pasted or spoken text from a web page to the G2 as sorted notes.
 * [g2Rest](https://github.com/Boycham/g2Rest) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-18 - Shows restaurant floor tasks to servers on the G2; an LA Hacks project.
@@ -283,7 +284,6 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [even\_g2\_glass\_ui](https://github.com/a44056283-maker/even_g2_glass_ui) ⭐ 0 | 🐛 3 | 🌐 Python | 📅 2026-05-05 - Provides an operations assistant that combines the G2, R1 ring, and phone camera.
 * [anchor](https://github.com/rachelz2154/anchor) ⭐ 0 | 🐛 1 | 🌐 Python | 📅 2026-05-03 - Detects drifting focus and asks the wearer a short checkpoint question on the G2.
 * [gapvision](https://github.com/futurebasicsrepo/gapvision) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-08-22 - Shows customer data to retail staff on the G2; a simulator-first prototype.
-* [footnote](https://github.com/sohailgidwani/footnote) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-18 - Shows unfamiliar company terms and their owners on the G2.
 * [dashboardplus](https://github.com/semokamo/dashboardplus) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-13 - Shows a dashboard on the G2 built with the Even Hub SDK.
 * [g2-jw-daily-text](https://github.com/iantle/g2-jw-daily-text) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-29 - Fetches and shows a daily text on the G2, as a Finnish test app.
 * [g2-keep](https://github.com/aramood/g2-keep) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-12 - Connects Google Keep to the G2 and R1 as an experiment.
@@ -302,6 +302,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [G2-md-browser](https://github.com/r-castelo/G2-md-browser) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-02-21 - Markdown file reader with folder browsing, search, and phone-managed favourites.
 * [Obsidian on G2](https://github.com/luqezr/Obsidian-on-G2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-13 - Reads Obsidian notes with pixel-accurate pagination, fed by a companion Obsidian plugin over localhost.
 * [Obsidian on G2 (Lawiak)](https://github.com/Lawiak/even-g2-obsidian) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-16 - Reads your Obsidian notes on the G2 through a small read-only backend that you host.
+* [arxeven](https://github.com/kg6-sleipnir/arxeven) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-06 - Lets you find and read arXiv papers on the G2, with an AI copilot.
 * [Obsidian on G2 (kvx17)](https://github.com/kvx17/Obsidian-on-G2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-13 - Reads Obsidian notes on the glasses with a phone companion and an Obsidian plugin.
 * [even-web-reader](https://github.com/yamakake2580/even-web-reader) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-06 - Reads Hameln web novels on the G2 through a personal scraping backend.
 * [matrix-g2](https://github.com/logicalpeyote777/matrix-g2) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-07-19 - Matrix client that reads chats on the HUD and dictates replies by voice through a Python bridge.
@@ -313,7 +314,6 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Readwise for Even Realities G2](https://github.com/antonmogul/readwise-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - Browses Readwise Reader items on the G2, with optional AI summaries and archive by hold.
 * [WhisPrompt](https://github.com/ewfefrs/teleprompt) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-10-01 - Sends teleprompter scripts from an Android app to the G2 over BLE.
 * [X for G2](https://github.com/ihorkatkov/x-for-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-03 - Reads the X For You and Following timelines on the G2, one post at a time.
-* [arxeven](https://github.com/kg6-sleipnir/arxeven) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-06 - Lets you find and read arXiv papers on the G2, with an AI copilot.
 * [Pageborne](https://github.com/mjtomei/pageborne) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-24 - Reads Markdown, text and PDF files on the G2 with voice questions.
 * [teleprompter](https://github.com/robsartin/teleprompter) ⭐ 0 | 🐛 9 | 🌐 TypeScript | 📅 2026-07-11 - Scrolls teleprompter text on the G2.
 * [biblia-even-g2](https://github.com/gilvancorrea/biblia-even-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-15 - Shows a paginated long-text reader on the G2, used for a Bible.
@@ -331,22 +331,22 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [MeshCore G2](https://github.com/haydenkz/meshcore-g2) ⭐ 2 | 🐛 3 | 🌐 Java | 📅 2026-11-24 - Shows MeshCore mesh radio messages on the G2 through an Android helper app.
 * [Daily App](https://github.com/marcometz/daily-app-even-g2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-19 - Multi-screen G2 app with a dashboard, RSS reader, and shopping list, with persisted state and navigation.
 * [NOSnieuws\_G2](https://github.com/SachaEpskamp/NOSnieuws_G2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-03 - Unofficial NOS (Dutch public broadcaster) news reader for the G2.
+* [CyberNews](https://github.com/zakpatrik/CyberNews-evenrealities-app) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Merges four cybersecurity news feeds into one scrollable headline list.
 * [Send to G2](https://github.com/GenomiskDiagnostik/share-with-g2) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-29 - Sends shared text and links from Android to the G2 through a local inbox app.
 * [Even Messenger](https://github.com/antonioeram/even-app-messenger) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-13 - Reads WhatsApp chats and replies by voice on the G2, using a self-hosted Go gateway.
+* [Wee Hours](https://github.com/tianhaoz95/wee-hours) ⭐ 1 | 🐛 0 | 🌐 Swift | 📅 2026-10-15 - Newborn feed, diaper, and nap log with voice, watch, and G2 ring input.
 * [Glance for iOS](https://github.com/toladele/glance-ios) ⭐ 1 | 🐛 0 | 🌐 Swift | 📅 2026-09-28 - Turns messages from your own backend into iOS notifications that the Even app mirrors to the G2.
 * [even-matrix](https://github.com/narfman0/even-matrix) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-19 - Matrix messaging on the G2 with voice input and message-history browsing.
 * [even-my-news-hub](https://github.com/r-tkbyc/even-my-news-hub) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-11-18 - Personal news hub for the G2, built as a dependency-free HTML, CSS, and JavaScript app.
 * [TeleGlance](https://github.com/jalatif/even-g2-tele-glance) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-22 - Reads Telegram chats and sends short replies, with voice transcription that runs locally.
-* [CyberNews](https://github.com/zakpatrik/CyberNews-evenrealities-app) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Merges four cybersecurity news feeds into one scrollable headline list.
 * [Messages for Faceclaw](https://github.com/DeeJanuz/deej-faceclaw-messenger) ⭐ 0 | 🐛 0 | 🌐 Java | 📅 2026-09-24 - Signal and SMS inbox on the glasses through the Faceclaw SDK.
 * [TG Glance (Gemmahadi)](https://github.com/Gemmahadi/tg-glance) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-19 - Shows Telegram chats on the glasses and sends AI-drafted replies.
 * [TG Glance (Klowor2002)](https://github.com/Klowor2002/tg-glance) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Shows Telegram digests on the glasses and sends AI-drafted replies with one tap.
 * [GeekReader KR](https://github.com/PDSAPWCV/g2-geekreader) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-18 - Reads GeekNews titles and Korean summaries on the G2, with save for later.
 * [Alem dos Pontos (farol-noticias)](https://github.com/andrebadini/farol-noticias) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-12 - News reader for Brazilian outlets from RSS feeds, with voice search and offline favorites.
-* [Field Mastery](https://github.com/ansarireza/Field-Mastery) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Builds a daily study and news digest for a research field and shows it on the glasses.
+* [Field Mastery](https://github.com/ansarireza/Field-Mastery) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Builds a daily study and news digest for a research field and shows it on the glasses.
 * [G2 Meldinger](https://github.com/herlids/g2-meldinger) ⭐ 0 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-17 - Shows SMS, Messenger, Snapchat, and Gmail notifications on the G2 with AI reply suggestions.
 * [Inbox 30](https://github.com/tegar07257/inbox30) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-19 - Shows Gmail, Calendar and Tasks on the G2 for 30-second inbox triage.
-* [Wee Hours](https://github.com/tianhaoz95/wee-hours) ⭐ 0 | 🐛 0 | 🌐 Swift | 📅 2026-10-15 - Newborn feed, diaper, and nap log with voice, watch, and G2 ring input.
 * [even-inbox](https://github.com/byndcloud/even-inbox) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-16 - Shows a Telegram and WhatsApp inbox on the G2 through Evolution API.
 * [even-g2-tabnews](https://github.com/atzingen/even-g2-tabnews) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-22 - Reads recent TabNews posts on the G2 with paginated pages.
 * [bluersky](https://github.com/elijahsgh/bluersky) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27 - Reads a Bluesky feed on the G2.
@@ -406,17 +406,17 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 
 ## Apps - Smart Home and Car
 
-* [tesla-even-g2](https://github.com/nickustinov/tesla-even-g2) ⭐ 29 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-14 - Tesla vehicle status and controls.
+* [tesla-even-g2](https://github.com/nickustinov/tesla-even-g2) ⭐ 30 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-14 - Tesla vehicle status and controls.
 * [even-home-assistant](https://github.com/maik353-debug/even-home-assistant) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-13 - Home Assistant dashboard and control from the glasses.
 * [g2\_macrodroid](https://github.com/gpsnmeajp/g2_macrodroid) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2026-05-11 - Trigger MacroDroid automations from the G2.
 * [Homekit-Integration-Even-Hub](https://github.com/ArmasF31/Homekit-Integration-Even-Hub) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-01 - Apple HomeKit control via a local Mac bridge.
-* [connect-remote](https://github.com/Jack-Berry/connect-remote) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-28 - Remote companion for Genesis, Kia, and Hyundai vehicles showing battery, range, and climate on the G2.
+* [connect-remote](https://github.com/Jack-Berry/connect-remote) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Remote companion for Genesis, Kia, and Hyundai vehicles showing battery, range, and climate on the G2.
+* [Bambu G2](https://github.com/NishBuilds/bambu-g2) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-28 - Bambu Lab 3D printer status and basic print controls through a self-hosted Linux bridge.
 * [KlipKommander](https://github.com/doombadroid/KlipKommander) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-21 - Controls a Klipper 3D printer from the G2 through Moonraker.
 * [alfred](https://github.com/maxglynjones/alfred) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2026-10-11 - English-butler assistant for the G2 and iPhone, hosted in your own Home Assistant.
-* [Bambu G2](https://github.com/NishBuilds/bambu-g2) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-28 - Bambu Lab 3D printer status and basic print controls through a self-hosted Linux bridge.
+* [EvenSmartThings](https://github.com/dmyster145/EvenSmartThings) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-17 - Runs SmartThings scenes and controls devices from the G2.
 * [glass-car-dash](https://github.com/drrobotk/glass-car-dash) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-06 - Driving dashboard and media remote for the G2.
 * [Tesla Even G2](https://github.com/sangularvilue/tesla-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Shows Tesla status and sends vehicle commands from the G2 through the Tessie API.
-* [EvenSmartThings](https://github.com/dmyster145/EvenSmartThings) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-17 - Runs SmartThings scenes and controls devices from the G2.
 * [lahacks](https://github.com/matheusfarocha/lahacks) ⭐ 0 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-18 - Shows live vehicle speed in miles per hour on the G2.
 * [homeutilities](https://github.com/ggmark18/homeutilities) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-10-24 - Shows bus times and cat litter box status on the G2.
 
@@ -451,7 +451,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 
 ## Apps - Finance and Markets
 
-* [even-market](https://github.com/fabioglimb/even-market) ⭐ 10 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-06 - Stock market quotes and watchlists on the glasses.
+* [even-market](https://github.com/fabioglimb/even-market) ⭐ 11 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-06 - Stock market quotes and watchlists on the glasses.
 * [Even Balance](https://github.com/Morfeussession2/EVEN-G2-Balance) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-17 - Personal finance HUD tracking balances and spending categories on the G2.
 * [even-g2-crypto-ticker](https://github.com/ARNLTony/even-g2-crypto-ticker) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-30 - Live cryptocurrency price ticker for the G2.
 * [evenhub-news-ticker](https://github.com/valve4/evenhub-news-ticker) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-11 - Live financial news ticker for the G2.
@@ -616,31 +616,31 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 
 ## Apps - Coding Agents and Terminals
 
-* [Pane](https://github.com/greenfield-inc/Pane) ⭐ 695 | 🐛 354 | 🌐 TypeScript | 📅 2026-11-29 - Shows agent notifications from many computers on the G2 and opens live terminals.
-* [tellurion](https://github.com/steventsvik/tellurion) ⭐ 144 | 🐛 1 | 🌐 Zig | 📅 2026-11-28 - Shows a Mac terminal for AI coding agents on the G2 through a QR-paired Even Hub app.
-* [CanvasTTY](https://github.com/howdeploy/CanvasTTY) ⭐ 141 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - Adds an Even G2 companion to an AI-agent desktop for terminal and agent workflows.
+* [Pane](https://github.com/greenfield-inc/Pane) ⭐ 702 | 🐛 360 | 🌐 TypeScript | 📅 2026-11-30 - Shows agent notifications from many computers on the G2 and opens live terminals.
+* [tellurion](https://github.com/steventsvik/tellurion) ⭐ 144 | 🐛 3 | 🌐 Zig | 📅 2026-11-30 - Shows a Mac terminal for AI coding agents on the G2 through a QR-paired Even Hub app.
+* [CanvasTTY](https://github.com/howdeploy/CanvasTTY) ⭐ 143 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-30 - Adds an Even G2 companion to an AI-agent desktop for terminal and agent workflows.
 * [claude-code-g2](https://github.com/sam-siavoshian/claude-code-g2) ⭐ 42 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - Run Claude Code hands-free from the G2 via voice and temple taps, billed against a Claude subscription.
 * [OpenVide](https://github.com/open-vide/openvide) ⭐ 34 | 🐛 6 | 🌐 TypeScript | 📅 2026-07-06 - Remote control for Claude Code and Codex sessions with a G2 WebView client over an SSH and HTTPS bridge.
 * [cc-g2](https://github.com/wmoto-ai/cc-g2) ⭐ 33 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-24 - Control a Claude Code session from the G2: approve or deny prompts and enter voice commands.
-* [G2CC](https://github.com/expectbugs/G2CC) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-14 - Direct-BLE Claude Code dispatch for the G2 with DJI two-mic noise cancellation and Parakeet ASR.
+* [G2CC](https://github.com/expectbugs/G2CC) ⭐ 26 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-14 - Direct-BLE Claude Code dispatch for the G2 with DJI two-mic noise cancellation and Parakeet ASR.
 * [t3-even](https://github.com/Nsttt/t3-even) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-26 - Shows T3 Code agent threads on the G2 and lets you answer questions with the ring.
 * [g2mirror](https://github.com/jimrandomh/g2mirror) ⭐ 12 | 🐛 2 | 🌐 Rust | 📅 2026-09-24 - Rust utility for mirroring a terminal session to the G2 display.
 * [evenhub-app-ui](https://github.com/JustinasLa/evenhub-app-ui) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-03 - Even Hub design system packaged as a Claude Code skill, with color tokens, typography, layout rules, and 193 SVG icons.
-* [Smart Glasses Skills](https://github.com/hinty-eu/smart-glasses-skills) ⭐ 8 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-15 - Provides agent skills that teach coding agents to build apps for G2 and other smart glasses.
+* [Smart Glasses Skills](https://github.com/hinty-eu/smart-glasses-skills) ⭐ 8 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-15 - Provides agent skills that teach coding agents to build apps for G2 and other smart glasses.
 * [even-better](https://github.com/pawaca/even-better) ⭐ 7 | 🐛 2 | 🌐 TypeScript | 📅 2026-07-15 - Mirrors live Claude Code and Codex terminal sessions to the G2 over the Even Terminal protocol.
 * [even-terminal-pi](https://github.com/lallenlowe/even-terminal-pi) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-06-16 - Runs the pi coding agent on the G2 as an Even Terminal provider.
 * [HeadLenss](https://github.com/takashicompany/headlenss) ⭐ 6 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-28 - Drive Claude Code on your PC by voice from the G2, plus tmux control from a phone browser.
-* [polaris](https://github.com/luxdotdev/polaris) ⭐ 6 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-24 - Includes a G2 extension for coding-agent sessions, approvals, and voice replies.
-* [cos-glasses-server](https://github.com/ukaoma/cos-glasses-server) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Self-hosted heads-up-display server that drives the G2 from a local Claude Code CLI.
-* [Hrdle](https://github.com/hrdle/hrdle) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Controls coding agents such as Claude Code and Codex from the G2 and a phone over Tailscale.
+* [polaris](https://github.com/luxdotdev/polaris) ⭐ 6 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - Includes a G2 extension for coding-agent sessions, approvals, and voice replies.
+* [cos-glasses-server](https://github.com/ukaoma/cos-glasses-server) ⭐ 5 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-30 - Self-hosted heads-up-display server that drives the G2 from a local Claude Code CLI.
+* [Hrdle](https://github.com/hrdle/hrdle) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Controls coding agents such as Claude Code and Codex from the G2 and a phone over Tailscale.
 * [G2C (TMUXor)](https://github.com/liyiyuian/tmuxor) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-18 - Shows Claude Code and Codex sessions from Herdr on the G2 and continues them by voice.
+* [T3 Code G2](https://github.com/xrehpicx/t3-g2) ⭐ 5 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-28 - Shows pinned T3 Code threads on the glasses with streaming replies and voice messages.
 * [tmux-on-g2](https://github.com/Tohoso/tmux-on-g2) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-19 - Streams a tmux pane to the glasses with double-tap voice input.
 * [even-g2-hermes](https://github.com/wingk1314/even-g2-hermes) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-09 - Connects the G2 to Hermes agents through AI-proxy, Terminal Mode, and Even Hub plugin integrations.
 * [Work Bench](https://github.com/aaronrau/workbench) ⭐ 4 | 🐛 0 | 🌐 Dart | 📅 2026-11-25 - Sends hands-free requests and approvals to Claude Code or Codex on a paired computer, using G2 audio and R1 ring gestures over native BLE.
 * [even-terminal-opencode](https://github.com/WichardRiezebos/even-terminal-opencode) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-15 - Adapter that runs opencode sessions from OpenChamber in the official Even terminal mode.
 * [EvenToggle](https://github.com/killmashinator/even-toggle) ⭐ 4 | 🐛 3 | 🌐 Makefile | 📅 2026-07-23 - macOS menu bar app that starts and stops the even-terminal server for Claude Code.
 * [GlanceCode](https://github.com/sousyllc/glancecode) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-21 - Controls Claude Code, Codex and Gemini CLI sessions from the G2.
-* [T3 Code G2](https://github.com/xrehpicx/t3-g2) ⭐ 4 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-28 - Shows pinned T3 Code threads on the glasses with streaming replies and voice messages.
 * [claude-hud](https://github.com/m4rpqfbbc2-debug/claude-hud) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-15 - Voice-driven Claude Code terminal HUD for the G2.
 * [quiet-terminal](https://github.com/hmmhmmhm/quiet-terminal) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - Shows text typed on the phone on the G2 and links to a terminal, X timeline, and news.
 * [EvenCode](https://github.com/TheOmran/EvenCode) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Voice-driven Claude Code conversations on the G2, including scrolling results and answering interactive prompts.
@@ -649,16 +649,16 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Even Terminal Launcher](https://github.com/3mintimer/even-terminal-launcher) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-07-05 - macOS and Windows tray app for managing Even Terminal connection profiles and supervising agent sessions.
 * [GitGlass](https://github.com/ARCANGEL0/GitGlass) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - GitHub client for the G2 with dashboard, pull requests, issues, feed, and notifications.
 * [g2-channels](https://github.com/Alireza29675/g2-channels) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-31 - Two-way terminal for Claude Code sessions: talk to a session and read its replies on the glasses.
-* [muxway-glasses-even](https://github.com/notmarkopadjen/muxway-glasses-even) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - Shows tmux panes on the glasses and lets you answer AI coding agents by voice.
-* [terminal-mode-console](https://github.com/sunasaji/terminal-mode-console) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-04 - Drives one Claude Code, Codex or local LLM session from PC, phone, G2 and CLI.
+* [G2 Claude Code](https://github.com/atillasaadat/g2_claude_rc) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - Controls Claude Code from the G2: see status, approve tools and speak prompts.
+* [muxway-glasses-even](https://github.com/notmarkopadjen/muxway-glasses-even) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Shows tmux panes on the glasses and lets you answer AI coding agents by voice.
+* [terminal-mode-console](https://github.com/sunasaji/terminal-mode-console) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - Drives one Claude Code, Codex or local LLM session from PC, phone, G2 and CLI.
 * [remoteagent](https://github.com/appback/remoteagent) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-05 - Controls coding sessions from Telegram or a terminal, with an optional G2 API.
 * [claude-fleet](https://github.com/answertree/claude-fleet) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-23 - Shows every Claude Code session on one G2 slide and takes answers from the ring.
 * [PRLens](https://github.com/VTorres09/PRLens) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-22 - Reads your open GitHub pull requests on the G2.
 * [even-g2-gsd-bridge](https://github.com/Luc3as/even-g2-gsd-bridge) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-11 - Views and steers live GSD-PI coding agents from the G2 over the even-terminal protocol.
-* [G2 Claude Code](https://github.com/atillasaadat/g2_claude_rc) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-21 - Controls Claude Code from the G2: see status, approve tools and speak prompts.
 * [omp-terminal](https://github.com/danielrod36/omp-terminal) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-13 - Runs oh-my-pi coding sessions on the G2 through the stock Even Terminal app.
 * [glasses-g2](https://github.com/foncdev/glasses-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-12 - Controls Claude Code sessions on a Mac from the G2 touchpad.
-* [T3 Even G2](https://github.com/michft/t3-even-g2) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Adds G2 and R1 ring control, thread picker and dictation to the T3 Code agent app.
+* [T3 Even G2](https://github.com/michft/t3-even-g2) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - Adds G2 and R1 ring control, thread picker and dictation to the T3 Code agent app.
 * [float-code](https://github.com/palon7/float-code) ⭐ 0 | 🐛 4 | 🌐 TypeScript | 📅 2026-04-07 - Monitors and controls Claude Code sessions from the G2.
 * [eveng2-remote](https://github.com/na2kera/eveng2-remote) ⭐ 0 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-20 - Sends approvals and voice commands from the G2 to cmux and coding agents on a Mac.
 * [claudedeck](https://github.com/clausm0n/claudedeck) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-29 - Shows Claude Code sessions on the G2 and lets the user approve tool calls.
@@ -672,7 +672,7 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 
 ## AI and Agent Integrations
 
-* [openagi](https://github.com/spshulem/openagi) ⭐ 19 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-29 - Hosts an always-on local agent with a G2 guide and voice supervisor.
+* [openagi](https://github.com/spshulem/openagi) ⭐ 19 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-30 - Hosts an always-on local agent with a G2 guide and voice supervisor.
 * [Dots Bridge Kit](https://github.com/Corvelis/dots-bridge-kit) ⭐ 18 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-11 - Local Mac bridge that connects a ChatGPT Dot to apps, with a G2 app for voice and calls.
 * [hermes-even-ai-plugin](https://github.com/kisaragi-mochi/hermes-even-ai-plugin) ⭐ 15 | 🐛 3 | 🌐 Python | 📅 2026-08-28 - Adds the G2 as a HUD front end for Hermes Agent through the Even App Add Agent feature.
 * [Hermes G2 HUD](https://github.com/zd87pl/hermes-g2-hud) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-11 - Monitors Hermes agents and cron jobs on the G2 with voice commands.
@@ -683,17 +683,17 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Unofficial Even G2 Local Assistant](https://github.com/marienbaptiste/unofficial-even-g2-local-assistant) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-04-19 - Local-first voice assistant for the G2 with Whisper STT and dual-model routing between local Qwen and a cloud fallback.
 * [even-g2-agentic-app](https://github.com/brianmatzelle/even-g2-agentic-app) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-05 - Agentic framework for the G2 with voice input, MCP tools, and interactive widgets on the display.
 * [g2-claude-remote](https://github.com/ThatCrispyToast/g2-claude-remote) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - Controls Claude remote-control sessions from the G2 with a HUD app, companion panel, and uvx-runnable bridge.
-* [hermes-evenhub-bridge](https://github.com/huntsyea/hermes-evenhub-bridge) ⭐ 7 | 🐛 15 | 🌐 Python | 📅 2026-11-28 - Python adapter exposing the G2 as a Hermes agent platform.
+* [hermes-evenhub-bridge](https://github.com/huntsyea/hermes-evenhub-bridge) ⭐ 7 | 🐛 14 | 🌐 Python | 📅 2026-11-30 - Python adapter exposing the G2 as a Hermes agent platform.
 * [Glint](https://github.com/redhelix/glint-public) ⭐ 7 | 🐛 0 | 📅 2026-02-21 - Streams OpenClaw AI answers to the glasses through a relay server.
 * [Even-Voice-AI](https://github.com/MrScautHD/Even-Voice-AI) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-05-01 - Wake-word voice assistant using the browser's speech recognition, GPT-4o-mini, and streaming text-to-speech routed to the phone.
 * [hermes-even-hub-app](https://github.com/huntsyea/hermes-even-hub-app) ⭐ 6 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28 - G2 WebView client that drives locally running Hermes agents hands-free with voice and streaming responses.
-* [Dot Link](https://github.com/YusukeIt0/dot-link) ⭐ 6 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-29 - Connects a ChatGPT Dot to the glasses with location, route, and weather context.
+* [Dot Link](https://github.com/YusukeIt0/dot-link) ⭐ 6 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Connects a ChatGPT Dot to the glasses with location, route, and weather context.
+* [glasses-platform](https://github.com/100yenadmin/glasses-platform) ⭐ 6 | 🐛 14 | 🌐 Python | 📅 2026-11-21 - Puts a Hermes agent on G2 and other glasses with a gateway and Even Hub app.
+* [EDITH](https://github.com/aliabbasackkka-glitch/edith-g2) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29 - Talks to any AI with your own key on the G2, in a browser or on a PC.
 * [Marginalia](https://github.com/benikigai/marginalia) ⭐ 5 | 🐛 0 | 🌐 C | 📅 2026-10-20 - On-device voice agent that runs Gemma 4 on an iPhone and shows commentary on the glasses.
 * [openclaw-even-g2-bridge-skill](https://github.com/dAAAb/openclaw-even-g2-bridge-skill) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-09 - Connects the G2 to OpenClaw agents through a Cloudflare Worker.
 * [Cue](https://github.com/tntpsu/Cue) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-09 - Real-time conversation coach suggesting responses live, powered by Deepgram speech-to-text and Claude.
 * [evenai-gemini-bridge](https://github.com/langerhans/evenai-gemini-bridge) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2026-03-04 - Rewrites the built-in Even-AI voice intents to Google Gemini, with request deduplication.
-* [EDITH](https://github.com/aliabbasackkka-glitch/edith-g2) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-29 - Talks to any AI with your own key on the G2, in a browser or on a PC.
-* [glasses-platform](https://github.com/100yenadmin/glasses-platform) ⭐ 4 | 🐛 13 | 🌐 Python | 📅 2026-11-21 - Puts a Hermes agent on G2 and other glasses with a gateway and Even Hub app.
 * [even-jarvis](https://github.com/iDigz/even-jarvis) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-07 - OpenClaw-powered assistant with glasses-mic voice input, streamed responses, and image generation.
 * [EvenG2-OpenAI-Agent](https://github.com/UniqueBanana78/EvenG2-OpenAI-Agent) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-06-23 - Connects the Even AI custom agent to the OpenAI API with a Python server.
 * [rev/eyes](https://github.com/rube11/rev-eyes) ⭐ 3 | 🐛 1 | 🌐 Go | 📅 2026-11-08 - Gives a voice assistant on the G2 with memories, reminders, and watches synced to a web app.
@@ -709,9 +709,10 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [cervos](https://github.com/marienbaptiste/cervos) ⭐ 2 | 🐛 0 | 🌐 Dart | 📅 2026-03-29 - Provides an open-source, privacy-first AI assistant for the G2.
 * [GlassAI](https://github.com/BondIT-ApS/glass-ai) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-15 - Voice-first assistant for the G2 bridging to a Hermes agent over an OpenAI-compatible API, with a companion phone app.
 * [AI Sales Assistant](https://github.com/ObadaSayed/EvenRealities-AI-Sales-Assistant) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-22 - Browses Salesforce accounts and surfaces live meeting cues on the lens from speech transcription and GPT.
-* [Muse Relay](https://github.com/3mintimer/muse-relay) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-24 - Sends chat messages and images to a Muse agent and shows its replies on the G2.
+* [Muse Relay](https://github.com/3mintimer/muse-relay) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Sends chat messages and images to a Muse agent and shows its replies on the G2.
 * [Even G2 Fact Checker](https://github.com/Jackmin801/even-g2-fact-checker) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-09 - Fact-checks the last 30 seconds of speech when you tap the G2.
 * [BUD (Bots Up Display)](https://github.com/cmdlabtech/bud) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-10 - Sends spoken tasks from the G2 to your Grok Bots.
+* [G2 ChatGPT Relay](https://github.com/gugupig/g2-chatgpt-relay) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-16 - Talks to ChatGPT from the G2 by driving chatgpt.com on an Android phone.
 * [even-discord-bridge](https://github.com/pilwonhur/even-discord-bridge) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-22 - Sends your speech from the G2 to a Discord AI assistant and shows the reply.
 * [joatGlass](https://github.com/LopeWale/joatGlass) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Runs a personal AI assistant for the G2 on a Mac Studio, with an iPhone as relay.
 * [openclaw-even-g2-node](https://github.com/solavrc/openclaw-even-g2-node) ⭐ 1 | 🐛 1 | 🌐 TypeScript | 📅 2026-07-03 - Connects the G2 to a private OpenClaw Gateway.
@@ -732,7 +733,6 @@ The [Even Realities G2](https://www.evenrealities.com) are everyday display smar
 * [Claude for Even AI](https://github.com/dsdadsasdaaaaaaaa/claude-for-even-ai) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-15 - Answers Even AI questions with Claude through a Home Assistant integration.
 * [CoachLens](https://github.com/galenjauss/coachlens) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-16 - Turns a spoken note from an instructor into logs, parent emails and plan changes.
 * [sc-even](https://github.com/gcc3/sc-even) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-03 - Connects the G2 to the Simple AI CLI with speech input and lens replies.
-* [G2 ChatGPT Relay](https://github.com/gugupig/g2-chatgpt-relay) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-16 - Talks to ChatGPT from the G2 by driving chatgpt.com on an Android phone.
 * [G2 Assistant (khj0209)](https://github.com/khj0209/even-g2-assistant) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - Shows Claude answers on the G2 with a small pixel bear mascot.
 * [Pull Tab](https://github.com/liaonet/pull-tab-g2) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - Lets you talk to your Tab assistant from the glasses by triple-tap voice.
 * [Even G2 Local Agent](https://github.com/marcosncosta1/even-g2-local-agent) ⭐ 0 | 🐛 0 | 📅 2026-06-06 - Runs a local voice agent for G2 notes and lists with an Ollama model.
@@ -818,4 +818,4 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) f
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
