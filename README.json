@@ -99,7 +99,7 @@
             "id": 1452350211,
             "language": "Dart",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-11T10:13:20Z",
+            "last_commit": "2026-12-01T09:46:14Z",
             "open_issues": 0,
             "owner": "even-realities",
             "repo": "flutter_enterprise_sdk",
@@ -193,7 +193,7 @@
             "open_issues": 3,
             "owner": "nickustinov",
             "repo": "even-g2-notes",
-            "stars": 122,
+            "stars": 123,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
@@ -385,11 +385,11 @@
             "id": 677829141,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:01:32Z",
+            "last_commit": "2026-12-02T06:56:20Z",
             "open_issues": 116,
             "owner": "Mentra-Community",
             "repo": "MentraOS",
-            "stars": 2468,
+            "stars": 2470,
             "topics": [
               "activelook",
               "conversational-ai",
@@ -421,11 +421,11 @@
             "id": 1222470891,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T21:05:04Z",
-            "open_issues": 21,
+            "last_commit": "2026-12-01T01:46:08Z",
+            "open_issues": 22,
             "owner": "jimrandomh",
             "repo": "faceclaw",
-            "stars": 134,
+            "stars": 135,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
@@ -531,7 +531,7 @@
             "open_issues": 0,
             "owner": "gabrielevierti",
             "repo": "glyph",
-            "stars": 26,
+            "stars": 27,
             "topics": [
               "even-realities",
               "even-realities-g2",
@@ -558,11 +558,11 @@
             "id": 1219525508,
             "language": null,
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T22:16:02Z",
+            "last_commit": "2026-12-02T06:58:10Z",
             "open_issues": 6,
             "owner": "Mentra-Community",
             "repo": "Mentra-Bluetooth-SDK-Starter-Kit",
-            "stars": 20,
+            "stars": 21,
             "topics": []
           },
           "first_seen": "2026-09-13T14:18:45.432Z"
@@ -583,7 +583,7 @@
             "open_issues": 0,
             "owner": "Thepizzapie",
             "repo": "OpenEvenSdk",
-            "stars": 12,
+            "stars": 13,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
@@ -604,7 +604,7 @@
             "open_issues": 0,
             "owner": "RAZKOM",
             "repo": "g2-kit",
-            "stars": 8,
+            "stars": 9,
             "topics": []
           },
           "first_seen": "2026-11-23T22:00:16.536Z"
@@ -780,7 +780,7 @@
             "id": 1252976697,
             "language": "Swift",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:05:36Z",
+            "last_commit": "2026-12-02T06:37:58Z",
             "open_issues": 1,
             "owner": "Mentra-Community",
             "repo": "mentra-bluetooth-sdk-ios",
@@ -1262,6 +1262,27 @@
         },
         {
           "node_type": "item",
+          "title": "Glance-Companion",
+          "description": "Android media control companion for the G2.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Android Media Control for Even Realities.",
+            "homepage": null,
+            "id": 1251449584,
+            "language": null,
+            "license": null,
+            "last_commit": "2026-06-15T10:03:24Z",
+            "open_issues": 0,
+            "owner": "Munkhu1",
+            "repo": "Glance-Companion",
+            "stars": 1,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T21:10:09.932Z"
+        },
+        {
+          "node_type": "item",
           "title": "even-demo-kit",
           "description": "Turns G2 simulator recordings into demo videos with a transparent background, so the UI looks like it runs on real glasses.",
           "children": [],
@@ -1459,27 +1480,6 @@
             "open_issues": 0,
             "owner": "r-tkbyc",
             "repo": "takemotions-gps-bridge",
-            "stars": 0,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T21:10:09.932Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Glance-Companion",
-          "description": "Android media control companion for the G2.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Android Media Control for Even Realities.",
-            "homepage": null,
-            "id": 1251449584,
-            "language": null,
-            "license": null,
-            "last_commit": "2026-06-15T10:03:24Z",
-            "open_issues": 0,
-            "owner": "Munkhu1",
-            "repo": "Glance-Companion",
             "stars": 0,
             "topics": []
           },
@@ -1698,8 +1698,8 @@
             "id": 1465869611,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T06:55:45Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T05:50:50Z",
+            "open_issues": 3,
             "owner": "jarekbird",
             "repo": "earshot",
             "stars": 0,
@@ -2028,7 +2028,7 @@
             "open_issues": 0,
             "owner": "ithinkthisiscool",
             "repo": "open-g2-hub",
-            "stars": 8,
+            "stars": 9,
             "topics": [
               "ble-protocol",
               "even-g2",
@@ -2108,6 +2108,27 @@
         },
         {
           "node_type": "item",
+          "title": "Even G2 Controller App",
+          "description": "Flutter app that scans for the G2 over BLE, runs the handshake and shows a teleprompter.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Flutter app for Even G2 Smart Glasses - BLE teleprompter",
+            "homepage": null,
+            "id": 1132960717,
+            "language": "Dart",
+            "license": null,
+            "last_commit": "2026-10-08T23:07:22Z",
+            "open_issues": 0,
+            "owner": "fumicado",
+            "repo": "even-g2-flutter-app",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
+        },
+        {
+          "node_type": "item",
           "title": "even-r1-m5stopwatch",
           "description": "Registers an M5Stack StopWatch in the Even app to send input events to the G2.",
           "children": [],
@@ -2123,27 +2144,6 @@
             "owner": "timit3-github",
             "repo": "even-r1-m5stopwatch",
             "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Even G2 Controller App",
-          "description": "Flutter app that scans for the G2 over BLE, runs the handshake and shows a teleprompter.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Flutter app for Even G2 Smart Glasses - BLE teleprompter",
-            "homepage": null,
-            "id": 1132960717,
-            "language": "Dart",
-            "license": null,
-            "last_commit": "2026-10-08T23:07:22Z",
-            "open_issues": 0,
-            "owner": "fumicado",
-            "repo": "even-g2-flutter-app",
-            "stars": 2,
             "topics": []
           },
           "first_seen": "2026-11-23T22:00:16.536Z"
@@ -2342,7 +2342,7 @@
             "open_issues": 8,
             "owner": "jimrandomh",
             "repo": "g2flash",
-            "stars": 58,
+            "stars": 59,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
@@ -2359,7 +2359,7 @@
             "id": 1171904371,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:15:36Z",
+            "last_commit": "2026-12-02T02:18:20Z",
             "open_issues": 0,
             "owner": "kalanihelekunihi",
             "repo": "evenRealities-openCFW",
@@ -2444,6 +2444,35 @@
         },
         {
           "node_type": "item",
+          "title": "G2 bootloader patch",
+          "description": "Patches the G2 bootloader to run RAM programs over UART through the case pogo pins.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A patch for Even Realities G2 glasses bootloader to allow debugging and recovery through the case's pogo pins",
+            "homepage": null,
+            "id": 1446556861,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-15T09:43:20Z",
+            "open_issues": 1,
+            "owner": "drdaeman",
+            "repo": "g2-bootloader-patch",
+            "stars": 7,
+            "topics": [
+              "bootloader",
+              "dfu",
+              "even-g2",
+              "even-realities",
+              "even-realities-g2",
+              "firmware",
+              "patch"
+            ]
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
+        },
+        {
+          "node_type": "item",
           "title": "Even G1 Firmware",
           "description": "Open-source replacement firmware for the G1 glasses that stays compatible with the official app.",
           "children": [],
@@ -2465,35 +2494,6 @@
         },
         {
           "node_type": "item",
-          "title": "G2 bootloader patch",
-          "description": "Patches the G2 bootloader to run RAM programs over UART through the case pogo pins.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A patch for Even Realities G2 glasses bootloader to allow debugging and recovery through the case's pogo pins",
-            "homepage": null,
-            "id": 1446556861,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-15T09:43:20Z",
-            "open_issues": 1,
-            "owner": "drdaeman",
-            "repo": "g2-bootloader-patch",
-            "stars": 6,
-            "topics": [
-              "bootloader",
-              "dfu",
-              "even-g2",
-              "even-realities",
-              "even-realities-g2",
-              "firmware",
-              "patch"
-            ]
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
-        },
-        {
-          "node_type": "item",
           "title": "g2emu",
           "description": "Runs genuine G2 firmware in Renode and shows the display in a GTK app.",
           "children": [],
@@ -2508,7 +2508,7 @@
             "open_issues": 0,
             "owner": "ithinkthisiscool",
             "repo": "g2emu",
-            "stars": 5,
+            "stars": 6,
             "topics": [
               "emulator",
               "firmware",
@@ -2530,7 +2530,7 @@
             "id": 1338724476,
             "language": "Kotlin",
             "license": null,
-            "last_commit": "2026-11-30T22:42:30Z",
+            "last_commit": "2026-12-02T05:05:35Z",
             "open_issues": 0,
             "owner": "expectbugs",
             "repo": "damage-wm",
@@ -2648,9 +2648,9 @@
             "description": "Hello. This is my repo for HardwareOne - A software experience made for ESP32 series chips and various kinds of sensors.",
             "homepage": null,
             "id": 1475855374,
-            "language": null,
-            "license": null,
-            "last_commit": "2026-11-28T17:56:05Z",
+            "language": "C++",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-02T02:01:16Z",
             "open_issues": 0,
             "owner": "CadenGithubB",
             "repo": "HardwareOne",
@@ -2698,7 +2698,7 @@
             "id": 1157465417,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-03-01T17:57:24Z",
+            "last_commit": "2026-12-01T09:11:36Z",
             "open_issues": 0,
             "owner": "thibautrey",
             "repo": "even-stars",
@@ -2942,7 +2942,7 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-24T15:28:14Z",
-            "open_issues": 5,
+            "open_issues": 4,
             "owner": "hofstede-matheus",
             "repo": "notion-ultimate-brain-even-g2",
             "stars": 2,
@@ -4493,7 +4493,7 @@
             "id": 1342823067,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-04T03:32:56Z",
+            "last_commit": "2026-12-01T12:43:43Z",
             "open_issues": 0,
             "owner": "agoodbear",
             "repo": "slidecue",
@@ -5808,7 +5808,7 @@
             "id": 1185651027,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-10-09T12:40:30Z",
+            "last_commit": "2026-12-01T09:11:33Z",
             "open_issues": 2,
             "owner": "thibautrey",
             "repo": "even-messages",
@@ -5944,7 +5944,7 @@
             "id": 1361323888,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-24T22:35:01Z",
+            "last_commit": "2026-12-01T22:53:45Z",
             "open_issues": 3,
             "owner": "haydenkz",
             "repo": "meshcore-g2",
@@ -6011,7 +6011,7 @@
             "id": 1326568745,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-30T11:05:11Z",
+            "last_commit": "2026-12-01T18:39:37Z",
             "open_issues": 0,
             "owner": "zakpatrik",
             "repo": "CyberNews-evenrealities-app",
@@ -6292,7 +6292,7 @@
             "id": 1436464333,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-30T16:02:42Z",
+            "last_commit": "2026-12-01T23:02:19Z",
             "open_issues": 0,
             "owner": "ansarireza",
             "repo": "Field-Mastery",
@@ -6601,6 +6601,27 @@
         },
         {
           "node_type": "item",
+          "title": "Drive HUD",
+          "description": "Shows speed, speed limit, camera alerts, and turn-by-turn directions on the glasses while driving.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1458604614,
+            "language": "TypeScript",
+            "license": null,
+            "last_commit": "2026-11-20T09:18:15Z",
+            "open_issues": 0,
+            "owner": "khj0209",
+            "repo": "even-g2-HUD",
+            "stars": 2,
+            "topics": []
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
+        },
+        {
+          "node_type": "item",
           "title": "wander",
           "description": "Surfaces nearby points of interest on the G2.",
           "children": [],
@@ -6750,27 +6771,6 @@
             "open_issues": 0,
             "owner": "andoshin11",
             "repo": "departure",
-            "stars": 1,
-            "topics": []
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Drive HUD",
-          "description": "Shows speed, speed limit, camera alerts, and turn-by-turn directions on the glasses while driving.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1458604614,
-            "language": "TypeScript",
-            "license": null,
-            "last_commit": "2026-11-20T09:18:15Z",
-            "open_issues": 0,
-            "owner": "khj0209",
-            "repo": "even-g2-HUD",
             "stars": 1,
             "topics": []
           },
@@ -7160,7 +7160,7 @@
             "id": 1446928557,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-11T11:59:39Z",
+            "last_commit": "2026-12-01T07:30:41Z",
             "open_issues": 0,
             "owner": "dragonautilus",
             "repo": "simple-transit",
@@ -7546,7 +7546,7 @@
             "open_issues": 0,
             "owner": "nickustinov",
             "repo": "tesla-even-g2",
-            "stars": 30,
+            "stars": 31,
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
@@ -8782,8 +8782,8 @@
             "id": 1127583731,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-21T07:45:15Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T14:42:01Z",
+            "open_issues": 4,
             "owner": "plenoai",
             "repo": "pleno-live",
             "stars": 4,
@@ -8811,6 +8811,27 @@
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Cue (iuriiKolyadin)",
+          "description": "Shows sound alerts such as sirens and doorbells, with direction, on the G2 for deaf users.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Critical sound awareness for deaf and hard-of-hearing people on Even Realities G2 glasses. LA Hacks 2026",
+            "homepage": null,
+            "id": 1423647816,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-10-20T00:03:06Z",
+            "open_issues": 0,
+            "owner": "iuriiKolyadin",
+            "repo": "lahacks",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
         },
         {
           "node_type": "item",
@@ -8846,27 +8867,6 @@
             ]
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Cue (iuriiKolyadin)",
-          "description": "Shows sound alerts such as sirens and doorbells, with direction, on the G2 for deaf users.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Critical sound awareness for deaf and hard-of-hearing people on Even Realities G2 glasses. LA Hacks 2026",
-            "homepage": null,
-            "id": 1423647816,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-10-20T00:03:06Z",
-            "open_issues": 0,
-            "owner": "iuriiKolyadin",
-            "repo": "lahacks",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
         },
         {
           "node_type": "item",
@@ -8923,6 +8923,36 @@
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Helix G2",
+          "description": "Shows live captions, answers, summaries, and fact checks on the glasses, using your own AI keys.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Conversation intelligence for Even Realities G2 smart glasses: live captions, answers, summaries and checks on the glasses, running in the Even app with your own AI keys.",
+            "homepage": null,
+            "id": 1464941956,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-24T06:44:30Z",
+            "open_issues": 10,
+            "owner": "FJiangArthur",
+            "repo": "Even-G2-Intelligence",
+            "stars": 1,
+            "topics": [
+              "conversation-intelligence",
+              "even-hub",
+              "even-realities",
+              "g2",
+              "llm",
+              "smart-glasses",
+              "speech-to-text",
+              "typescript"
+            ]
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
         },
         {
           "node_type": "item",
@@ -9110,36 +9140,6 @@
             "repo": "EVENCOMMS",
             "stars": 0,
             "topics": []
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Helix G2",
-          "description": "Shows live captions, answers, summaries, and fact checks on the glasses, using your own AI keys.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Conversation intelligence for Even Realities G2 smart glasses: live captions, answers, summaries and checks on the glasses, running in the Even app with your own AI keys.",
-            "homepage": null,
-            "id": 1464941956,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-24T06:44:30Z",
-            "open_issues": 10,
-            "owner": "FJiangArthur",
-            "repo": "Even-G2-Intelligence",
-            "stars": 0,
-            "topics": [
-              "conversation-intelligence",
-              "even-hub",
-              "even-realities",
-              "g2",
-              "llm",
-              "smart-glasses",
-              "speech-to-text",
-              "typescript"
-            ]
           },
           "first_seen": "2026-11-23T22:00:16.536Z"
         },
@@ -9692,7 +9692,7 @@
             "id": 1362291648,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-09-15T07:44:43Z",
+            "last_commit": "2026-12-01T10:58:38Z",
             "open_issues": 0,
             "owner": "kuma0128",
             "repo": "planetarium-even-g2",
@@ -11137,7 +11137,7 @@
             "id": 1167545441,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T01:04:09Z",
+            "last_commit": "2026-12-01T22:43:26Z",
             "open_issues": 2,
             "owner": "wmoto-ai",
             "repo": "even-g2-matrix",
@@ -11780,11 +11780,11 @@
             "id": 1168072728,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T22:35:19Z",
-            "open_issues": 360,
+            "last_commit": "2026-12-02T07:52:09Z",
+            "open_issues": 260,
             "owner": "greenfield-inc",
             "repo": "Pane",
-            "stars": 702,
+            "stars": 705,
             "topics": [
               "agent-manager",
               "agentic-ai",
@@ -11822,8 +11822,8 @@
             "id": 1391060376,
             "language": "Zig",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T23:10:30Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T07:50:30Z",
+            "open_issues": 1,
             "owner": "steventsvik",
             "repo": "Tellurion",
             "stars": 144,
@@ -11889,7 +11889,7 @@
             "open_issues": 0,
             "owner": "sam-siavoshian",
             "repo": "claude-code-g2",
-            "stars": 42,
+            "stars": 43,
             "topics": [
               "ai-assistant",
               "anthropic",
@@ -11957,8 +11957,8 @@
             "id": 1171654603,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T01:10:37Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-01T18:31:08Z",
+            "open_issues": 5,
             "owner": "wmoto-ai",
             "repo": "cc-g2",
             "stars": 33,
@@ -12202,8 +12202,8 @@
             "id": 1391282688,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T20:43:40Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T06:35:07Z",
+            "open_issues": 2,
             "owner": "luxdotdev",
             "repo": "polaris",
             "stars": 6,
@@ -12223,7 +12223,7 @@
             "id": 1262436708,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:28:16Z",
+            "last_commit": "2026-12-02T03:59:08Z",
             "open_issues": 2,
             "owner": "ukaoma",
             "repo": "cos-glasses-server",
@@ -12244,7 +12244,7 @@
             "id": 1314940991,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T10:01:51Z",
+            "last_commit": "2026-12-02T02:53:18Z",
             "open_issues": 1,
             "owner": "hrdle",
             "repo": "hrdle",
@@ -12476,6 +12476,27 @@
         },
         {
           "node_type": "item",
+          "title": "quiet-terminal",
+          "description": "Shows text typed on the phone on the G2 and links to a terminal, X timeline, and news.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Write on your phone and see your words on your glasses. Stay connected to your terminal, X timeline, and news in the same app.",
+            "homepage": null,
+            "id": 1464185491,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-11-23T04:00:18Z",
+            "open_issues": 0,
+            "owner": "hmmhmmhm",
+            "repo": "quiet-terminal",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
+        },
+        {
+          "node_type": "item",
           "title": "claude-hud",
           "description": "Voice-driven Claude Code terminal HUD for the G2.",
           "children": [],
@@ -12494,27 +12515,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T21:10:09.932Z"
-        },
-        {
-          "node_type": "item",
-          "title": "quiet-terminal",
-          "description": "Shows text typed on the phone on the G2 and links to a terminal, X timeline, and news.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Write on your phone and see your words on your glasses. Stay connected to your terminal, X timeline, and news in the same app.",
-            "homepage": null,
-            "id": 1464185491,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-23T04:00:18Z",
-            "open_issues": 0,
-            "owner": "hmmhmmhm",
-            "repo": "quiet-terminal",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
         },
         {
           "node_type": "item",
@@ -12696,8 +12696,8 @@
             "id": 1431368937,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T20:30:39Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T19:11:32Z",
+            "open_issues": 2,
             "owner": "notmarkopadjen",
             "repo": "muxway-glasses-even",
             "stars": 1,
@@ -12907,7 +12907,7 @@
             "id": 1373864183,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:35:46Z",
+            "last_commit": "2026-12-02T07:07:56Z",
             "open_issues": 1,
             "owner": "michft",
             "repo": "t3-even-g2",
@@ -13123,8 +13123,8 @@
             "id": 1232455937,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T22:54:45Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-02T07:17:42Z",
+            "open_issues": 17,
             "owner": "Spshulem",
             "repo": "openAGI",
             "stars": 19,
@@ -13190,7 +13190,7 @@
             "open_issues": 0,
             "owner": "zd87pl",
             "repo": "hermes-g2-hud",
-            "stars": 13,
+            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-11-23T22:00:16.536Z"
@@ -13239,6 +13239,32 @@
         },
         {
           "node_type": "item",
+          "title": "OcuClaw for Hermes Agent",
+          "description": "Puts a Hermes agent on the G2 through an Even Hub app and a Hermes plugin.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "OcuClaw for Hermes Agent — Even G2 + Even Hub bridge. HERMES-ONLY: OpenClaw users install with 'openclaw plugins install clawhub:ocuclaw', not from this repo.",
+            "homepage": null,
+            "id": 1319212795,
+            "language": "JavaScript",
+            "license": null,
+            "last_commit": "2026-11-19T06:46:30Z",
+            "open_issues": 1,
+            "owner": "ocuclaw",
+            "repo": "ocuclaw",
+            "stars": 10,
+            "topics": [
+              "even-g2",
+              "even-hub",
+              "hermes-agent",
+              "ocuclaw"
+            ]
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
+        },
+        {
+          "node_type": "item",
           "title": "Grok Bot G2",
           "description": "Talks to your Grok Bots from the G2 with push-to-talk voice.",
           "children": [],
@@ -13260,32 +13286,6 @@
         },
         {
           "node_type": "item",
-          "title": "OcuClaw for Hermes Agent",
-          "description": "Puts a Hermes agent on the G2 through an Even Hub app and a Hermes plugin.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "OcuClaw for Hermes Agent — Even G2 + Even Hub bridge. HERMES-ONLY: OpenClaw users install with 'openclaw plugins install clawhub:ocuclaw', not from this repo.",
-            "homepage": null,
-            "id": 1319212795,
-            "language": "JavaScript",
-            "license": null,
-            "last_commit": "2026-11-19T06:46:30Z",
-            "open_issues": 1,
-            "owner": "ocuclaw",
-            "repo": "ocuclaw",
-            "stars": 9,
-            "topics": [
-              "even-g2",
-              "even-hub",
-              "hermes-agent",
-              "ocuclaw"
-            ]
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
-        },
-        {
-          "node_type": "item",
           "title": "Unofficial Even G2 Local Assistant",
           "description": "Local-first voice assistant for the G2 with Whisper STT and dual-model routing between local Qwen and a cloud fallback.",
           "children": [],
@@ -13300,6 +13300,27 @@
             "open_issues": 0,
             "owner": "marienbaptiste",
             "repo": "unofficial-even-g2-local-assistant",
+            "stars": 8,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T21:10:09.932Z"
+        },
+        {
+          "node_type": "item",
+          "title": "hermes-evenhub-bridge",
+          "description": "Python adapter exposing the G2 as a Hermes agent platform.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Even Realities G2 smart glasses as a Hermes platform adapter (published from even-g2-hermes monorepo)",
+            "homepage": null,
+            "id": 1254523907,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-30T15:07:39Z",
+            "open_issues": 14,
+            "owner": "huntsyea",
+            "repo": "hermes-evenhub-bridge",
             "stars": 8,
             "topics": []
           },
@@ -13355,27 +13376,6 @@
         },
         {
           "node_type": "item",
-          "title": "hermes-evenhub-bridge",
-          "description": "Python adapter exposing the G2 as a Hermes agent platform.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Even Realities G2 smart glasses as a Hermes platform adapter (published from even-g2-hermes monorepo)",
-            "homepage": null,
-            "id": 1254523907,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-30T15:07:39Z",
-            "open_issues": 14,
-            "owner": "huntsyea",
-            "repo": "hermes-evenhub-bridge",
-            "stars": 7,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T21:10:09.932Z"
-        },
-        {
-          "node_type": "item",
           "title": "Glint",
           "description": "Streams OpenClaw AI answers to the glasses through a relay server.",
           "children": [],
@@ -13392,6 +13392,37 @@
             "repo": "glint-public",
             "stars": 7,
             "topics": []
+          },
+          "first_seen": "2026-11-23T22:00:16.536Z"
+        },
+        {
+          "node_type": "item",
+          "title": "glasses-platform",
+          "description": "Puts a Hermes agent on G2 and other glasses with a gateway and Even Hub app.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Your own Hermes agent on smart glasses and voice devices: it sees what you see, answers by voice, and reminds you.",
+            "homepage": null,
+            "id": 1425384643,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-21T16:22:20Z",
+            "open_issues": 14,
+            "owner": "100yenadmin",
+            "repo": "glasses-platform",
+            "stars": 7,
+            "topics": [
+              "ai-agent",
+              "ai-glasses",
+              "hermes",
+              "hermes-agent",
+              "hermes-plugin",
+              "ray-ban-meta",
+              "smart-glasses",
+              "voice-assistant",
+              "wearables"
+            ]
           },
           "first_seen": "2026-11-23T22:00:16.536Z"
         },
@@ -13449,7 +13480,7 @@
             "id": 1411825690,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T16:58:53Z",
+            "last_commit": "2026-12-01T19:37:18Z",
             "open_issues": 4,
             "owner": "YusukeIt0",
             "repo": "dot-link",
@@ -13464,37 +13495,6 @@
               "mcp",
               "openai-dot",
               "smart-glasses"
-            ]
-          },
-          "first_seen": "2026-11-23T22:00:16.536Z"
-        },
-        {
-          "node_type": "item",
-          "title": "glasses-platform",
-          "description": "Puts a Hermes agent on G2 and other glasses with a gateway and Even Hub app.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Your own Hermes agent on smart glasses and voice devices: it sees what you see, answers by voice, and reminds you.",
-            "homepage": null,
-            "id": 1425384643,
-            "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-11-21T16:22:20Z",
-            "open_issues": 14,
-            "owner": "100yenadmin",
-            "repo": "glasses-platform",
-            "stars": 6,
-            "topics": [
-              "ai-agent",
-              "ai-glasses",
-              "hermes",
-              "hermes-agent",
-              "hermes-plugin",
-              "ray-ban-meta",
-              "smart-glasses",
-              "voice-assistant",
-              "wearables"
             ]
           },
           "first_seen": "2026-11-23T22:00:16.536Z"
@@ -14094,7 +14094,7 @@
             "id": 1343268938,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T18:32:35Z",
+            "last_commit": "2026-12-01T22:15:48Z",
             "open_issues": 0,
             "owner": "LopeWale",
             "repo": "joatGlass",
@@ -14427,8 +14427,8 @@
             "id": 1258871844,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T10:37:24Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T23:05:47Z",
+            "open_issues": 2,
             "owner": "danielnguyen",
             "repo": "g2-vega-hud",
             "stars": 0,
@@ -14574,7 +14574,7 @@
             "id": 1376634433,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-26T20:01:32Z",
+            "last_commit": "2026-12-01T09:09:27Z",
             "open_issues": 0,
             "owner": "okou-ai",
             "repo": "okou-g2",
@@ -15972,7 +15972,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:21:08.993Z",
+    "last_updated": "2026-12-02T07:53:57.122Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated resources for building on the Even Realities G2 smart glasses.",
@@ -15984,7 +15984,7 @@
       "open_issues": 7,
       "owner": "pangoleen",
       "repo": "awesome-even-realities-g2",
-      "stars": 193,
+      "stars": 194,
       "topics": [
         "ar-glasses",
         "awesome",
